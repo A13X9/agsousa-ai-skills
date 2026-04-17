@@ -1,0 +1,5 @@
+.codex
+.mempalace/
+entities.json
+__pycache__/
+.DS_Store

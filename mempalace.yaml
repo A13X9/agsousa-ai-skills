@@ -1,0 +1,10 @@
+wing: agsousa_ai_skills
+rooms:
+- name: summarize
+  description: Files from summarize/
+  keywords:
+  - summarize
+  - summarize
+- name: general
+  description: Files that don't fit other rooms
+  keywords: []
